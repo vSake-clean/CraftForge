@@ -1,0 +1,53 @@
+{
+  "name": "craftforge",
+  "productName": "CraftForge",
+  "version": "0.1.0",
+  "description": "Desktopowy edytor złożeń 3D: import STL/OBJ/GLB/STEP, wymiary w mm, spawy, śruby, BOM.",
+  "main": "electron/main.cjs",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/copy-occt.mjs",
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "dist": "npm run build && electron-builder --linux AppImage",
+    "test:smoke": "npm run build && mkdir -p test-output && xvfb-run -a -s '-screen 0 1600x1000x24' electron scripts/smoke.cjs test-output"
+  },
+  "build": {
+    "appId": "pl.craftforge.app",
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "linux": {
+      "target": "AppImage",
+      "category": "Graphics"
+    },
+    "directories": {
+      "output": "release"
+    }
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "occt-import-js": "^0.0.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "three-mesh-bvh": "^0.10.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^39.8.10",
+    "electron-builder": "^26.18.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0"
+  },
+  "desktopName": "craftforge.desktop"
+}
