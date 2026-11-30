@@ -1,5 +1,7 @@
 # CraftForge
 
+**Polski** | [English](README.en.md)
+
 Desktopowy edytor złożeń 3D do projektowania konstrukcji takich jak hulajnoga elektryczna czy lekki motocykl elektryczny.
 Wczytujesz gotowe modele (silnik, sterownik, koła, akumulator), dodajesz profile ramy, ustawiasz wymiary z dokładnością do milimetra,
 łączysz części spoinami i śrubami. Program na bieżąco liczy masę i tworzy zestawienie materiałów.
@@ -32,7 +34,7 @@ Wymaga Node 20+. Electron 39 to ostatnia wersja zgodna z Node 20; nowsze wymagaj
 - **Dopasuj (A)**: przykłada powierzchnię jednej części do powierzchni drugiej (styk lub wyrównanie, opcjonalny odstęp).
 - **Spaw (J)**: spoina pachwinowa, czołowa lub obwodowa. Rura przyspawana końcem dostaje automatycznie spoinę obwodową.
 - **Śruba (B)**: przebija pakiet blach wzdłuż normalnej, mierzy jego grubość i dobiera normową długość śruby
-  (ISO 4017 + nakrętka ISO 4032 + podkładki ISO 7089, M4–M16).
+  (ISO 4017 + nakrętka ISO 4032 + podkładki ISO 7089, M4-M16).
 - **Zespoły**: części połączone spoinami lub śrubami poruszają się razem.
 - **Pomiar (M)**: odległość między punktami z Δx/Δy/Δz. Przy wskazywaniu można przyciągać do wierzchołka lub środka krawędzi.
 - **Masa i BOM**: objętość z siatki × gęstość materiału albo masa podana ręcznie (dla kupnych komponentów).
